@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="description" content="Discover VELLAFLEX handmade scented candles, thoughtful gifts and handcrafted collections.">
+  <title>VELLAFLEX | Handmade Scented Candles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js" defer></script>
+  <script src="pricing.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Handcrafted with care · Thoughtful gifts · Made to make moments special</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="VELLAFLEX home">
+      <img src="assets/vellaflex-logo.jpg" alt="VELLAFLEX Handmade Scented Candles logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#collection">Shop</a><a href="#pricing">Pricing</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#collection">Explore Collection <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">VELLAFLEX · THOUGHTFUL GIFTING</p>
+        <h1>Gifts that make<br><em>moments glow.</em></h1>
+        <p class="hero-text">Discover beautiful handmade candles, keepsakes and thoughtfully curated gifts for the moments worth remembering.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#collection">Discover the collection <span>→</span></a>
+          <a class="text-link" href="#story">Get to know us</a>
+        </div>
+        <div class="hero-note"><span class="sparkle">✳</span><span>Thoughtfully handmade<br><b>Beautifully gifted</b></span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-wrap hero-slider" aria-label="Featured VELLAFLEX products">
+          <div class="hero-slides" id="heroSlides">
+            <img class="hero-slide active" src="assets/products/collection-2-008.jpeg" alt="Featured VELLAFLEX handmade candle">
+            <img class="hero-slide" src="assets/products/collection-1-018.jpeg" alt="VELLAFLEX gift collection">
+            <img class="hero-slide" src="assets/products/collection-3-009.jpeg" alt="VELLAFLEX handcrafted gift">
+            <img class="hero-slide" src="assets/products/collection-2-014.jpeg" alt="VELLAFLEX candle and gift">
+          </div>
+          <div class="hero-slider-controls" aria-label="Product slideshow controls">
+            <button type="button" id="heroPrev" aria-label="Previous product">‹</button>
+            <div class="hero-dots" id="heroDots"><button class="active" type="button" aria-label="Show product 1"></button><button type="button" aria-label="Show product 2"></button><button type="button" aria-label="Show product 3"></button><button type="button" aria-label="Show product 4"></button></div>
+            <button type="button" id="heroNext" aria-label="Next product">›</button>
+          </div>
+        </div>
+        <span class="floating-note note-one">Beautifully<br>thoughtful</span>
+        <span class="floating-note note-two">Made to be remembered ✳</span>
+      </div>
+    </section>
+
+    <section class="promise-strip">
+      <div><span>✳</span> Handmade with care</div><div><span>✳</span> Thoughtful gifting</div><div><span>✳</span> Made for memorable moments</div>
+    </section>
+
+    <section class="collection section" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR FAVOURITE</p><h2>Explore our <em>collection</em></h2></div>
+        <p>Browse the VELLAFLEX creations and get in touch to enquire or place an order.</p>
+      </div>
+      <div class="price-intro"><span>THE VELLAFLEX EDIT</span><strong>Lovely finds for every celebration</strong><p>Each piece is made to bring a little more meaning to gifting. Tap any item to ask us for its current price and availability.</p></div>
+      <div class="shop-tools">
+        <div class="filters" id="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="candle">Candles & creations</button></div>
+        <label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Search collection..." aria-label="Search products"></label>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <button class="button button-outline load-more" id="loadMore">Load more</button>
+      <p class="catalog-note">Prices vary by design, size and personalisation. Contact us for today's price, bulk gifting and custom orders.</p>
+    </section>
+
+    <section class="pricing section" id="pricing">
+      <div class="section-heading"><div><p class="eyebrow">CLEAR, HONEST PRICING</p><h2>Find your perfect <em>piece</em></h2></div><p>Retail prices and special per-unit rates for bulk orders. Prices are in Indian Rupees (₹).</p></div>
+      <div class="bulk-banner"><div><strong>5+ pieces</strong><span>15% off retail</span></div><div><strong>10+ pieces</strong><span>30% off retail</span></div><div><strong>50+ pieces</strong><span>40% off retail</span></div></div>
+      <div class="pricing-filters" id="pricingFilters"><button class="filter active" data-price-filter="all">All prices</button><button class="filter" data-price-filter="Shaped & Fun Candles">Shaped & fun</button><button class="filter" data-price-filter="Glass & Statement Candles">Glass & statement</button><button class="filter" data-price-filter="Gift Boxes & Hampers">Gift boxes & hampers</button></div>
+      <div class="pricing-grid" id="pricingGrid"></div>
+      <p class="catalog-note">Bulk rates are per unit (piece or set as listed). Bulk prices are rounded as shown in the VellaFlex product catalogue.</p>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="story-image"><img src="assets/vellaflex-logo.jpg" alt="VELLAFLEX brand logo"></div>
+      <div class="story-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Made by hand.<br><em>Shared with heart.</em></h2>
+        <p>At VELLAFLEX, we believe the smallest details can make a moment feel special. Our handmade scented candle collection is created for cosy corners, meaningful celebrations and thoughtful gifting.</p>
+        <a class="text-link" href="#contact">Say hello <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-inner">
+        <img class="contact-logo" src="assets/vellaflex-logo.jpg" alt="VELLAFLEX logo">
+        <p class="eyebrow">A LITTLE NOTE FROM VELLAFLEX</p>
+        <h2>Thank you for being here.<br><em>Let’s make moments memorable.</em></h2>
+        <p class="contact-copy">Every gift tells a story. We’re so glad you stopped by to explore ours. Whenever you’re ready, we’d love to help you find something thoughtful, beautiful and made to make someone smile.</p>
+        <div class="contact-actions">
+          <a class="button button-light" id="contactWhatsapp" href="#" target="_blank" rel="noopener">Let’s create something special <span>↗</span></a>
+          <a class="instagram-cta" href="https://www.instagram.com/vellaflex.official/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span> Follow VELLAFLEX on Instagram <span aria-hidden="true">↗</span></a>
+          <a class="contact-back-link" href="#collection">Explore the collection <span>↑</span></a>
+        </div>
+        <p class="contact-signoff">With love &amp; warmth, <strong>Team VELLAFLEX</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="#home" class="footer-brand" aria-label="VELLAFLEX home"><img src="assets/vellaflex-logo.jpg" alt="VELLAFLEX"></a>
+    <span>Thoughtful gifting · Handmade with care</span>
+    <a class="footer-instagram" href="https://www.instagram.com/vellaflex.official/" target="_blank" rel="noopener noreferrer" aria-label="Follow VELLAFLEX on Instagram">◎ Follow us on Instagram</a>
+    <span>© <span id="year"></span> VELLAFLEX. Made with love.</span>
+  </footer>
+  <a class="floating-whatsapp" id="floatingWhatsapp" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+</body>
+</html>
