@@ -270,77 +270,77 @@ window.VELLAFLEX_PRODUCTS = [
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-056.jpeg",
+   "image": "collection-1-056.jpeg",
     "name": "VELLAFLEX Collection 055",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-057.jpeg",
+   "image": "collection-1-057.jpeg",
     "name": "VELLAFLEX Collection 056",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-058.jpeg",
+   "image": "collection-1-058.jpeg",
     "name": "VELLAFLEX Collection 057",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-059.jpeg",
+   "image": "collection-1-059.jpeg",
     "name": "VELLAFLEX Collection 058",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-060.jpeg",
+    "image": "collection-1-060.jpeg",
     "name": "VELLAFLEX Collection 059",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-061.jpeg",
+    "image": "collection-1-061.jpeg",
     "name": "VELLAFLEX Collection 060",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-062.jpeg",
+    "image": "collection-1-062.jpeg",
     "name": "VELLAFLEX Collection 061",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-063.jpeg",
+    "image": "collection-1-063.jpeg",
     "name": "VELLAFLEX Collection 062",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-064.jpeg",
+    "image": "collection-1-064.jpeg",
     "name": "VELLAFLEX Collection 063",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-065.jpeg",
+    "image": "collection-1-065.jpeg",
     "name": "VELLAFLEX Collection 064",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-066.jpeg",
+    "image": "collection-1-066.jpeg",
     "name": "VELLAFLEX Collection 065",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-067.jpeg",
+    "image": "collection-1-067.jpeg",
     "name": "VELLAFLEX Collection 066",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-068.jpeg",
+    "image": "collection-1-068.jpeg",
     "name": "VELLAFLEX Collection 067",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-069.jpeg",
+   "image": "collection-1-069.jpeg",
     "name": "VELLAFLEX Collection 068",
     "category": "All Products"
   },
   {
-    "image": "assets/products/collection-1-070.jpeg",
+    "image": "collection-1-070.jpeg",
     "name": "VELLAFLEX Collection 069",
     "category": "All Products"
   },
